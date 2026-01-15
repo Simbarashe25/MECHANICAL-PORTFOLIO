@@ -1,17 +1,7 @@
-import { Linkedin, Github, Mail } from 'lucide-react'
+import { Mail } from 'lucide-react'
 
 export function Footer() {
   const footerLinks = [
-    {
-      name: 'LinkedIn',
-      href: 'https://linkedin.com/in/simbarashe',
-      icon: Linkedin,
-    },
-    {
-      name: 'GitHub',
-      href: 'https://github.com/simbarashe',
-      icon: Github,
-    },
     {
       name: 'Email',
       href: 'mailto:joworingosimbarashe6@gmail.com',
